@@ -1,0 +1,5 @@
+versionCode=31
+minVersionCode=31
+versionName=3.5.0
+apkUrl=https://github.com/CoolModderOnTop/LauncherUpdates/releases/latest/download/Launcher.apk
+changelog=Initial release
