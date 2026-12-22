@@ -1,5 +1,5 @@
 versionCode=31
 minVersionCode=31
 versionName=3.5.0
-apkUrl=apkUrl=https://github.com/CoolModderOnTop/LauncherUpdates/releases/download/v3.5.0/GillaMod-v3.5.0.apk
+apkUrl=https://github.com/CoolModderOnTop/LauncherUpdates/releases/download/v3.5.0/GillaMod-v3.5.0.apk
 changelog=Initial release
